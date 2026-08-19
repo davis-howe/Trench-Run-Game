@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://umr5mfc6pvgd"]
+
+[ext_resource type="Texture2D" uid="uid://vm6kyq0bdtax" path="res://sprites/rectangle.png" id="2_cjuko"]
+[ext_resource type="Script" uid="uid://clri170g5c7hu" path="res://scripts/obstacle.gd" id="2_drdry"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_drdry"]
+size = Vector2(44, 16)
+
+[node name="rectangle" type="Area2D" unique_id=1115886394]
+modulate = Color(0.21176471, 1, 1, 1)
+script = ExtResource("2_drdry")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1715047571]
+texture = ExtResource("2_cjuko")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1573495227]
+shape = SubResource("RectangleShape2D_drdry")

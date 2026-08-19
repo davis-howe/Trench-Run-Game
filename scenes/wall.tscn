@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://c1uvpaxiqoy2j"]
+
+[ext_resource type="Texture2D" uid="uid://tvlw84ue0p42" path="res://sprites/wall.png" id="1_wykyb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wykyb"]
+size = Vector2(2, 768)
+
+[node name="wall" type="Area2D" unique_id=1762551565]
+
+[node name="wallSprite" type="Sprite2D" parent="." unique_id=593405833]
+position = Vector2(11, -176)
+scale = Vector2(0.25, 12)
+texture = ExtResource("1_wykyb")
+
+[node name="wallHitbox" type="CollisionShape2D" parent="." unique_id=579565345]
+position = Vector2(11, -176)
+shape = SubResource("RectangleShape2D_wykyb")

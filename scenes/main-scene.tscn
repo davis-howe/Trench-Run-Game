@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://e3kd3ochy63m"]
+
+[ext_resource type="PackedScene" uid="uid://dehwd4oux2ued" path="res://scenes/player_ship.tscn" id="1_h2w21"]
+[ext_resource type="Script" uid="uid://c4efaowhnyedg" path="res://scripts/game_handler.gd" id="1_t2smg"]
+[ext_resource type="PackedScene" uid="uid://c1uvpaxiqoy2j" path="res://scenes/wall.tscn" id="2_prwh2"]
+[ext_resource type="PackedScene" uid="uid://umr5mfc6pvgd" path="res://scenes/rectangle.tscn" id="3_qgjcv"]
+[ext_resource type="PackedScene" uid="uid://brn2g7k536krk" path="res://scenes/plus.tscn" id="4_a1lv3"]
+[ext_resource type="PackedScene" uid="uid://wflfwykbyhjw" path="res://scenes/circle.tscn" id="4_qgjcv"]
+
+[node name="Main-Scene" type="Node2D" unique_id=1499650855]
+
+[node name="GameHandler" type="Node2D" parent="." unique_id=1164777339]
+position = Vector2(0, -400)
+scale = Vector2(8, 1.75)
+script = ExtResource("1_t2smg")
+rectangle_ps = ExtResource("3_qgjcv")
+circle_ps = ExtResource("4_qgjcv")
+plus_ps = ExtResource("4_a1lv3")
+
+[node name="ObstacleManager" type="Node2D" parent="." unique_id=956587527]
+
+[node name="playerShip" parent="." unique_id=1562690755 instance=ExtResource("1_h2w21")]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1852477681]
+position = Vector2(0, -80)
+zoom = Vector2(3, 3)
+
+[node name="Walls" type="Node2D" parent="." unique_id=463505879]
+
+[node name="rightWall" parent="Walls" unique_id=1762551565 instance=ExtResource("2_prwh2")]
+position = Vector2(144, 88)
+
+[node name="leftWall" parent="Walls" unique_id=579610162 instance=ExtResource("2_prwh2")]
+position = Vector2(-144, -264)
+rotation = 3.1415927

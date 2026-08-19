@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dehwd4oux2ued"]
+
+[ext_resource type="Script" uid="uid://d1ityjvtv0rc6" path="res://scripts/player_ship.gd" id="1_ye4q7"]
+[ext_resource type="Texture2D" uid="uid://c8vcrh1u1gxwn" path="res://sprites/green arrow.png" id="2_ye4q7"]
+
+[sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_7t0u0"]
+points = PackedVector2Array(0, -8, 8, 0, 8, 4, -8, 4, -8, 0)
+
+[node name="playerShip" type="Area2D" unique_id=1562690755]
+script = ExtResource("1_ye4q7")
+
+[node name="shipSprite" type="Sprite2D" parent="." unique_id=267654691]
+texture = ExtResource("2_ye4q7")
+
+[node name="shipHitbox" type="CollisionShape2D" parent="." unique_id=975352649]
+shape = SubResource("ConvexPolygonShape2D_7t0u0")
